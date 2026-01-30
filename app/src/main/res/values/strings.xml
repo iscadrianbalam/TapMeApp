@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TapMe</string>
+    <string name="bienvenida">Bienvenido a TapMe</string>
+    <string name="btn1">Comenzar</string>
+    <string name="ti1">Tu nombre aquí</string>
+    <string name="tap">TAP</string>
+    <string name="contador">00:00</string>
+    <string name="saludo">Tú puedes, nombre</string>
+    <string name="texto_stats">Lograste acumular</string>
+    <string name="num_taps">0 taps</string>
+    <string name="btn_3">Nueva partida</string>
+</resources>
